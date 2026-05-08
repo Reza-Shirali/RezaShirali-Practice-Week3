@@ -1,0 +1,578 @@
+/* Start Project | Reza Shirali - Week3  -  Landing Page(BootCamp) */
+:root {
+  --transition: all 250ms ease-in 20ms;
+  --color-prime: #282828;
+  --backGround-prime: rgb(248, 250, 252);
+}
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  box-sizing: inherit;
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "ye";
+  font-size: 1.6rem;
+  width: 100%;
+  color: var(--color-prime);
+  background-color: var(--backGround-prime);
+}
+
+/* HEADER */
+
+.header {
+  background-color: #fff;
+  position: sticky;
+  min-width: 100%;
+  top: 0;
+  margin: 0 auto;
+  z-index: 20000;
+  height: 11.88rem;
+}
+
+.container {
+  padding: 3rem 8rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header__hum {
+  display: none;
+}
+.header__logo__img {
+  width: 10rem;
+  height: 5rem;
+}
+
+.header__nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6rem;
+}
+
+.nav__item {
+  list-style-type: none;
+}
+
+.item__link {
+  text-decoration: none;
+  font-family: "ye-bo";
+  color: #000;
+  font-size: 2rem;
+  transition: all 250ms ease-in 20ms;
+  position: relative;
+}
+.item__link:after {
+  content: "";
+  position: absolute;
+  width: 0.1rem;
+  height: 0.2rem;
+  background-color: #fff;
+  bottom: -0.5rem;
+  right: 0;
+  transition: var(--transition);
+}
+.item__link:hover::after {
+  width: 100%;
+  background-color: #7c3aed;
+}
+
+.item__link:hover {
+  color: #7c3aed;
+}
+
+.header__btns {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn__basket,
+.btn__log {
+  background-color: rgb(243, 232, 255);
+  padding: 2rem;
+  margin: 0 0.4rem;
+  border-radius: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: var(--transition);
+  font-size: 2rem;
+}
+.btn__basket svg,
+.btn__log svg {
+  transition: var(--transition);
+}
+.btn__log svg {
+  margin-left: 0.5rem;
+}
+.btn__log {
+  font-family: "ye-bo";
+  text-decoration: none;
+  color: #7c3aed;
+}
+.btn__basket:hover,
+.btn__log:hover {
+  background-color: #7c3aed;
+  color: rgb(243, 232, 255);
+}
+
+.btn__basket:hover svg,
+.btn__log:hover svg {
+  fill: rgb(243, 232, 255);
+}
+
+/* HEADER HERO */
+.header__hero {
+  width: 100%;
+  padding: 8rem 8rem 3rem 8rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.hero__caption {
+  display: flex;
+  justify-content: start;
+  align-items: start;
+  flex-direction: column;
+  line-height: 4.2rem;
+}
+.caption__text {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  width: 100%;
+  text-align: center;
+}
+.caption__title--1,
+.caption__title--2 {
+  font-family: "ye-bo";
+  font-size: 4.8rem;
+  color: #8a6ef8;
+  margin-bottom: 3rem;
+}
+.caption__second {
+  font-size: 2.8rem;
+  color: #282828;
+  margin-right: 5.3rem;
+}
+.caption__link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 25.7rem;
+  height: 5.6rem;
+  margin-top: 4.2rem;
+  text-decoration: none;
+  background-color: #8a6ef8;
+  border: 0.1rem solid #8a6ef8;
+  border-radius: 1rem;
+  color: #fff;
+  font-size: 2rem;
+  font-family: "ye-bo";
+  transition: var(--transition);
+}
+
+.caption__link:hover {
+  background-color: #fff;
+  color: #8a6ef8;
+}
+.banner--size {
+  display: block;
+  width: 47.7rem;
+  height: 47.7rem;
+}
+.caption__link--mobile {
+  display: none;
+  justify-content: center;
+  align-items: center;
+  width: 25.7rem;
+  height: 5.6rem;
+  margin-top: 4.2rem;
+  text-decoration: none;
+  background-color: #8a6ef8;
+  border: 0.1rem solid #8a6ef8;
+  border-radius: 1rem;
+  color: #fff;
+  font-size: 2rem;
+  font-family: "ye-bo";
+  transition: var(--transition);
+}
+.caption__link--mobile:hover {
+  background-color: #fff;
+  color: #8a6ef8;
+}
+
+/* Main */
+
+main {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  padding: 3rem 8rem 3rem 8rem;
+}
+.main {
+  width: 74%;
+}
+
+.main__menu {
+  max-width: 100%;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9.1rem;
+  padding: 1.2rem 2rem;
+  border: 0.1rem dashed #6308fd33;
+  border-radius: 2.1rem;
+  position: sticky;
+  top: calc(11.88rem + 1.6rem);
+  z-index: 1000;
+  margin-bottom: 4.3rem;
+}
+.menu__item {
+  list-style-type: none;
+}
+.menu__item--link {
+  text-decoration: none;
+  color: #282828;
+  font-size: 1.8rem;
+  transition: var(--transition);
+  position: relative;
+}
+.menu__item--link:after {
+  content: "";
+  position: absolute;
+  width: 0.1rem;
+  height: 0.2rem;
+  background-color: #fff;
+  bottom: 0;
+  right: 0;
+  transition: var(--transition);
+}
+.menu__item--link:hover {
+  color: #7c3aed;
+  font-weight: 800;
+}
+.menu__item--link:hover::after {
+  width: 100%;
+  background-color: #7c3aed;
+}
+.aside {
+  position: sticky;
+  z-index: 2000;
+  top: calc(11.88rem + 1.6rem);
+  max-width: 35.3rem;
+  height: 27.4rem;
+  box-shadow: 0px 0px 53px 37px #e6ddec40;
+  padding: 1.6rem 0.8rem;
+  border-radius: 2rem;
+  background-color: #fff;
+  margin-right: 1.2rem;
+}
+.aside__title {
+  margin: 2rem 5rem 5.2rem 5rem;
+  font-family: "ye-bo";
+  font-size: 2rem;
+  text-align: center;
+}
+.aside__caption {
+  padding: 0 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  justify-content: start;
+  align-items: start;
+  margin-bottom: 2.8rem;
+}
+.caption__top,
+.caption__bottom {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.8rem;
+  color: #00000099;
+}
+.caption__top--cash {
+  font-family: "ye-bo";
+  color: #00000059;
+  text-decoration: line-through #00000059 0.2rem;
+}
+.caption__bottom--text {
+  font-family: "ye-sb";
+  font-weight: 600;
+}
+.caption__bottom--cash {
+  font-family: "ye-sb";
+  color: #6308fd;
+}
+
+.aside__button {
+  display: block;
+  padding: 0.8rem 5.3rem;
+  text-align: center;
+  width: 100%;
+  background-color: #8a6ef8;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 1rem;
+  font-family: "ye-bo";
+  font-size: 1.8rem;
+  transition: var(--transition);
+  border: 0.1rem solid #8a6ef8;
+}
+
+.aside__button:hover {
+  background-color: #fff;
+  color: #8a6ef8;
+}
+.aside__button--mobile {
+  display: none !important;
+}
+.main__caption {
+  margin-bottom: 8.4rem;
+}
+.main__caption > h3 {
+  font-size: 2.8rem;
+  font-family: "ye-bo";
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+}
+.caption__text--top,
+.caption__text--bottom {
+  font-family: "va";
+  line-height: 206.99999999999997%;
+  font-size: 2rem;
+  text-align: justify;
+}
+
+.main__features > h3 {
+  font-family: "ye-bo";
+  font-weight: 700;
+  font-size: 2.8rem;
+  text-shadow: 0.3rem 0.4rem 0.4rem #59595985;
+  text-align: center;
+  cursor: pointer;
+}
+
+.main__features > h3 > span {
+  color: #8a6ef8;
+}
+
+.features__cards {
+  margin-top: 4.4rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+  gap: 1.8rem;
+}
+
+.card__container {
+  background-color: #fff;
+  min-height: 23.2rem;
+  border-radius: 1.6rem;
+  box-shadow: 0px 0px 22px 10px #e4a4ff29;
+  padding: 1.6rem 0.8rem;
+  cursor: pointer;
+  position: relative;
+  transition: var(--transition);
+}
+.card__icon {
+  display: block;
+  padding-right: 0.8rem;
+  padding-top: 0.5rem;
+  margin-bottom: 2.527rem;
+  width: 4.4rem;
+}
+.card__container > h4 {
+  margin-bottom: 1.4rem;
+}
+.features__caption {
+  font-size: 1.3rem;
+  text-align: justify;
+  color: #282828e5;
+}
+.card__container::before {
+  content: "";
+  position: absolute;
+  width: 4.4rem;
+  height: 4.4rem;
+  opacity: 1;
+  border-radius: 15px;
+  background: #ec141429;
+  opacity: 0;
+  top: 0.5rem;
+  right: 0.5rem;
+  transition: var(--transition);
+}
+.card__container--hover1:hover::before {
+  opacity: 1;
+}
+.card__container--hover2:hover::before {
+  background: #ff620029;
+  opacity: 1;
+}
+.card__container--hover3:hover::before {
+  background: #15b00029;
+  opacity: 1;
+}
+.card__container--hover4:hover::before {
+  background: #0066ff29;
+  opacity: 1;
+}
+.card__container--hover5:hover::before {
+  background: #7c3aed29;
+  opacity: 1;
+}
+.card__container--hover6:hover::before {
+  background: #ec135829;
+  opacity: 1;
+}
+.card__container--hover7:hover::before {
+  background: #00938729;
+  opacity: 1;
+}
+.card__container--hover8:hover::before {
+  background: #dfc60029;
+  opacity: 1;
+}
+
+.card__container:hover {
+  scale: 1.02;
+}
+
+.main__way {
+  height: auto;
+  min-height: unset;
+  margin-top: 8.3rem;
+  background-color: #fff;
+  box-shadow: 0px 0px 10px 0px #00000014;
+  padding: 3rem 0.8rem;
+  border-radius: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.main__way > h3 {
+  text-align: center;
+  font-family: "ye-bo";
+  font-size: 2.8rem;
+  cursor: pointer;
+  text-shadow: 0.3rem 0.4rem 0.4rem #59595985;
+  /* خط بالا با اینکه توی فیگما نبود من اضافه کردم منتور جان */
+  margin-bottom: 0rem;
+}
+.main__way > h3 > span {
+  color: #8a6ef8;
+}
+
+.way__learning {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  height: 30rem;
+  padding-bottom: 5rem;
+}
+.way__line {
+  position: relative;
+  width: 80%;
+  max-width: 80rem;
+  aspect-ratio: 16/9;
+  background: url("../images/svg/Line\ 16.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  margin: 0 auto;
+}
+.step {
+  width: 20%;
+  z-index: 1;
+}
+.step img {
+  width: 6rem;
+  height: 6rem;
+}
+.step h4 {
+  margin: 1rem 0;
+}
+
+.step--1 {
+  color: #f16529;
+  position: absolute;
+  top: 52%;
+  left: 89%;
+}
+
+.step--2 {
+  color: #f0db4f;
+  position: absolute;
+  top: 33%;
+  left: 66%;
+}
+
+.step--3 {
+  color: #ba0505;
+  position: absolute;
+  top: 50%;
+  left: 40%;
+}
+.step--4 {
+  color: #072dc6;
+  position: absolute;
+  top: 33%;
+  left: 16%;
+}
+.step--5 {
+  color: #000;
+  position: absolute;
+  top: 50%;
+  left: -8%;
+}
+
+.step--1 p {
+  width: 25rem;
+  position: relative;
+  top: -4px;
+  right: -3rem;
+}
+.step__caption {
+  font-size: 1.2rem;
+  font-family: "ye-bo";
+  transition: var(--transition);
+}
+.icon__step {
+  cursor: pointer;
+}
+.step--2 p,
+.step--3 p,
+.step--4 p {
+  width: 25rem;
+  position: relative;
+  top: 0rem;
+  right: -4rem;
+}
+
+.step--5 p {
+  width: 22rem;
+  position: relative;
+  top: 0rem;
+  right: -4rem;
+}
+
+.way__line__mobile {
+  display: none;
+}

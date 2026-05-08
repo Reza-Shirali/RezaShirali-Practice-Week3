@@ -1,0 +1,28 @@
+@font-face {
+  font-family: "ye";
+  src: url("../fonts/YekanBakhFaNum-Regular.woff2");
+}
+
+@font-face {
+  font-family: "ye-sb";
+  src: url("../fonts/YekanBakhFaNum-SemiBold.woff2");
+}
+
+@font-face {
+  font-family: "ye-bo";
+  src: url("../fonts/YekanBakhFaNum-Bold.woff2");
+}
+@font-face {
+  font-family: "ye-bl";
+  src: url("../fonts/YekanBakhFaNum-Black.woff2");
+}
+
+@font-face {
+  font-family: "ye-li";
+  src: url("../fonts/YekanBakh-Light.woff2");
+}
+
+@font-face {
+  font-family: "va";
+  src: url("../fonts/Vazirmatn-Regular.woff2");
+}

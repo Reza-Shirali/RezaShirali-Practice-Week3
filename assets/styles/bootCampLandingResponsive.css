@@ -1,0 +1,439 @@
+@media (min-width: 1201px) and (max-width: 1400px) {
+  .caption__second {
+    font-size: 2.2rem;
+  }
+  .main__menu {
+    gap: 5.1rem;
+    justify-content: space-between;
+  }
+  .main {
+    margin-left: 1rem;
+  }
+}
+
+@media (max-width: 1348px) {
+  .main__menu {
+    gap: 5rem;
+  }
+}
+
+@media (min-width: 1125px) {
+  .aside {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+  }
+  .aside__title {
+    margin: 0.5rem 2rem 0.5rem 2rem;
+  }
+  .aside__caption {
+    margin-bottom: 0;
+  }
+  .caption__top--text,
+  .caption__bottom--text {
+    font-size: 1.2rem !important;
+  }
+  .caption__bottom--cash {
+    font-size: 1.4rem !important;
+  }
+}
+
+@media (min-width: 1125px) and (max-width: 1288px) {
+  .caption__bottom--cash {
+    font-size: 1.6rem;
+  }
+  .caption__bottom--text {
+    font-size: 1.4rem;
+  }
+}
+
+@media (max-width: 1124px) {
+  main {
+    width: 100%;
+    flex-direction: column;
+  }
+  .main {
+    width: 100%;
+  }
+  .aside {
+    top: 0;
+    bottom: 1rem;
+    min-width: 100%;
+    height: auto;
+    z-index: 20000;
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    padding: 1.5rem 3rem;
+    flex-direction: row;
+    margin-right: 0;
+  }
+  .aside__title {
+    display: none;
+  }
+  .aside__button {
+    width: 20%;
+    height: 6rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.6rem;
+    padding: 0.8rem 0.5rem;
+  }
+  .aside__caption {
+    margin-bottom: 0;
+    width: 66%;
+  }
+  .main__menu {
+    justify-content: space-evenly;
+  }
+}
+
+@media (min-width: 1125px) and (max-width: 1359px) {
+  .step__caption {
+    font-size: 0.9rem;
+    width: 14rem !important;
+    right: -2rem !important;
+  }
+}
+
+@media (min-width: 920px) and (max-width: 1059px) {
+  .step__caption {
+    font-size: 1.1rem;
+    width: 16rem !important;
+    right: -1rem !important;
+  }
+}
+
+@media (max-width: 963px) {
+  .header__logo,
+  .header__nav {
+    display: none;
+  }
+  .header__hum {
+    display: block;
+    width: 4rem;
+  }
+  .header__hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .caption__link {
+    display: none;
+  }
+  .caption__link--mobile {
+    display: flex;
+  }
+  .caption__title--1 .caption__title--2 {
+    font-size: 3.6rem;
+  }
+  .hero__caption {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .caption__second {
+    margin-right: 0;
+    font-size: 1.5rem;
+    text-align: center;
+  }
+  .caption__text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .caption__link {
+    margin-top: 1rem;
+  }
+  .hero__banner {
+    margin-top: 5rem;
+  }
+  .aside__button {
+    font-size: 1.3rem;
+  }
+}
+
+@media (min-width: 920px) and (max-width: 1200px) {
+  .header__nav {
+    gap: 4rem;
+  }
+  .item__link {
+    font-size: 1.6rem;
+  }
+  .btn__log,
+  .btn__basket {
+    padding: 1rem;
+    font-size: 1.5rem;
+  }
+  .caption__title--1,
+  .caption__title--2 {
+    font-size: 3.6rem;
+    margin-bottom: 1.5rem;
+  }
+  .caption__second {
+    font-size: 2rem;
+    margin-right: 4.3rem;
+  }
+  .banner--size {
+    width: 30.7rem;
+    height: 30.7rem;
+  }
+  .main {
+    margin-left: 1rem;
+  }
+  .menu__item--link {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 920px) {
+  .btn__log,
+  .btn__basket {
+    padding: 1rem;
+    font-size: 1.5rem;
+  }
+  .menu__item--link {
+    font-size: 1.4rem;
+  }
+  .aside__button {
+    width: 30%;
+  }
+
+  /* عمودی کردن */
+  .way__line {
+    display: none;
+  }
+  .way__learning {
+    height: 80rem;
+  }
+  .way__line__mobile {
+    position: relative;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 0rem 4rem;
+    margin-top: 2.5rem;
+  }
+  .way__line__mobile > img {
+    position: absolute;
+    height: 65rem;
+    left: 19%;
+    top: 10%;
+  }
+  .step > div {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: center;
+  }
+  .step > div > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .step--1 {
+    text-align: start;
+    top: 4%;
+    left: 24%;
+    display: flex;
+    flex-direction: row-reverse;
+  }
+  .step--1 p,
+  .step--2 p,
+  .step--3 p,
+  .step--4 p,
+  .step--5 p {
+    text-align: center;
+    width: 40rem;
+    position: relative;
+    top: -4px;
+    right: -3rem;
+    color: #282828e5;
+    font-family: "ye-li";
+    font-weight: 300;
+  }
+
+  .step--2 {
+    text-align: start;
+    top: 28%;
+    left: 16%;
+    display: flex;
+    flex-direction: row-reverse;
+  }
+
+  .step--3 {
+    text-align: start;
+    top: 48%;
+    left: 23%;
+    display: flex;
+    flex-direction: row-reverse;
+  }
+  .step--4 {
+    text-align: start;
+    top: 70%;
+    left: 15%;
+    display: flex;
+    flex-direction: row-reverse;
+  }
+  .step--5 {
+    text-align: start;
+    top: 90%;
+    left: 23%;
+    display: flex;
+    flex-direction: row-reverse;
+  }
+}
+
+@media (max-width: 900px) {
+  main {
+    padding: 3rem 3rem 3rem 3rem;
+  }
+  .container {
+    padding: 3rem 2rem;
+  }
+  .caption__text--top,
+  .caption__text--bottom {
+    font-size: 1.5rem;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 742px) {
+  .caption__title--1,
+  .caption__title--2 {
+    font-size: 3.6rem;
+  }
+  .main__menu {
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 701px) {
+  .caption__top,
+  .caption__bottom {
+    font-size: 1.4rem;
+  }
+  .aside__caption {
+    padding-right: 0;
+  }
+
+  .step--1 p,
+  .step--2 p,
+  .step--3 p,
+  .step--4 p,
+  .step--5 p {
+    width: 30rem;
+    text-align: justify;
+  }
+}
+
+@media (max-width: 622px) {
+  .menu__item:last-child {
+    display: none;
+  }
+  .main__menu {
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 600px) {
+  .header__hero {
+    padding-top: 3rem;
+  }
+  .caption__title--1,
+  .caption__title--2 {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+  }
+  .caption__second {
+    font-size: 1rem;
+  }
+  .caption__link {
+    margin-top: 2rem;
+  }
+  .banner--size {
+    width: 26.2rem;
+    height: 26.2rem;
+    margin-top: 2rem;
+  }
+  .container {
+    padding: 3rem 2rem;
+  }
+  .menu__item--link {
+    font-size: 1.2rem;
+  }
+  .aside__button {
+    display: none;
+  }
+  .aside__button--mobile {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+  }
+  main {
+    padding: 3rem 2rem;
+  }
+  .step--1 p,
+  .step--2 p,
+  .step--3 p,
+  .step--4 p,
+  .step--5 p {
+    width: 25rem;
+    text-align: justify;
+  }
+}
+
+@media (max-width: 488px) {
+  .step--1 p,
+  .step--2 p,
+  .step--3 p,
+  .step--4 p,
+  .step--5 p {
+    width: 15rem;
+    font-size: 1.2rem;
+    text-align: justify;
+  }
+}
+
+@media (max-width: 480px) {
+  .header__hero {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+  .caption__title--1,
+  .caption__title--2 {
+    font-size: 3rem;
+  }
+  .main__menu {
+    gap: 0;
+  }
+  .caption__bottom--cash {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 365px) {
+  .header__hero {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+  .aside {
+    padding: 1.5rem 1.2rem;
+  }
+  .caption__title--1,
+  .caption__title--2 {
+    font-size: 2.5rem;
+  }
+  .caption__top--text,
+  .caption__bottom--text {
+    font-size: 1.2rem;
+  }
+  .caption__bottom--text {
+    width: 4.5rem;
+  }
+}
